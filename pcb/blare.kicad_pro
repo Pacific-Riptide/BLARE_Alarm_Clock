@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "blare.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
