@@ -3,7 +3,7 @@ title: "BLARE Alarm Clock"
 github: "BLARE_Alarm_Clock"
 description: "An alarm clock with controls to change the time, alarms, etc."
 created_at: "2026-03-20"
-total_time: "2h"
+total_time: "6h"
 ---
 
 # December 8, 2026: Completed BLARE Schematic Wiring and PCB Footprint Assigning
@@ -14,3 +14,14 @@ Spent around 2 hours learning the KiCad workflow from scratch and wiring the ent
 ![](https://fabricate.hackclub-assets.com/5f06b2819feaabb6656297abe56ffc0b396b5bc3d1fb4fe2e9d72b9c9b7102a6/image-png/BLARE%20PCB%20Design%20Day%201.png)
 
 **Total time spent: 2h**
+
+# December 17, 2026: Fully Routed the PCB, as well as starting the model.
+<!-- fabricate:entry 6702 -->
+
+I fully routed the PCB after organizing the components, but this took very long due to me constantly messing up layers and different pins. After this, I designed the PCB and exported all the files after running the full DRC, and I had to fix a few errors after the DRC. I also created my Onshape document and imported the needed parts.
+
+![](https://fabricate.hackclub-assets.com/af4ea649549e79de49c48e0d4c85db648489dec4710c893b465164e1cda7e46d/image-png/Screenshot%202026-12-17%20at%203.02.44%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/ee66b0cc511755f83aac4a651a4c27f6cf237b47e27ab90dd0c479facdddd499/image-png/Screenshot%202026-12-17%20at%203.02.13%E2%80%AFPM.png)
+![](https://fabricate.hackclub-assets.com/7cd982c14b5221d4780a165ff65d19239ccd83a53b69b0cd083d6d98f5d58e9d/image-png/Screenshot%202026-12-17%20at%203.01.59%E2%80%AFPM.png)
+
+**Total time spent: 4h**
